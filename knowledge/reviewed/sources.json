@@ -1,0 +1,82 @@
+[
+  {
+    "source_id": "usgs_spectral_library_v7",
+    "title": "USGS Spectral Library Version 7",
+    "source_type": "official_documentation",
+    "citation": "Kokaly et al. (2017), USGS Data Series 1035, doi:10.3133/ds1035",
+    "url": "https://doi.org/10.3133/ds1035",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "aster_spectral_library_v2",
+    "title": "The ASTER Spectral Library Version 2.0",
+    "source_type": "peer_reviewed",
+    "citation": "Baldridge et al. (2009), Remote Sensing of Environment 113(4), 711-715, doi:10.1016/j.rse.2008.11.007",
+    "url": "https://doi.org/10.1016/j.rse.2008.11.007",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "knipling_vegetation_1970",
+    "title": "Physical and Physiological Basis for the Reflectance of Visible and Near-Infrared Radiation from Vegetation",
+    "source_type": "peer_reviewed",
+    "citation": "Knipling (1970), Remote Sensing of Environment 1(3), 155-159, doi:10.1016/S0034-4257(70)80021-9",
+    "url": "https://doi.org/10.1016/S0034-4257(70)80021-9",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "gao_ndwi_1996",
+    "title": "NDWI—A Normalized Difference Water Index for Remote Sensing of Vegetation Liquid Water",
+    "source_type": "peer_reviewed",
+    "citation": "Gao (1996), Remote Sensing of Environment 58(3), 257-266, doi:10.1016/S0034-4257(96)00067-3",
+    "url": "https://doi.org/10.1016/S0034-4257(96)00067-3",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "pope_fry_water_1997",
+    "title": "Absorption Spectrum (380–700 nm) of Pure Water. II. Integrating Cavity Measurements",
+    "source_type": "peer_reviewed",
+    "citation": "Pope and Fry (1997), Applied Optics 36(33), 8710-8723, doi:10.1364/AO.36.008710",
+    "url": "https://doi.org/10.1364/AO.36.008710",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "herold_asphalt_2008",
+    "title": "Imaging Spectrometry and Asphalt Road Surveys",
+    "source_type": "peer_reviewed",
+    "citation": "Herold et al. (2008), Transportation Research Part C 16(2), 153-166, doi:10.1016/j.trc.2007.07.001",
+    "url": "https://doi.org/10.1016/j.trc.2007.07.001",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "garaba_plastics_2018",
+    "title": "An Airborne Remote Sensing Case Study of Synthetic Hydrocarbon Detection Using Short Wave Infrared Absorption Features Identified from Marine-Harvested Macro- and Microplastics",
+    "source_type": "peer_reviewed",
+    "citation": "Garaba and Dierssen (2018), Remote Sensing of Environment 205, 224-235, doi:10.1016/j.rse.2017.11.023",
+    "url": "https://doi.org/10.1016/j.rse.2017.11.023",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  },
+  {
+    "source_id": "hale_querry_water_1973",
+    "title": "Optical Constants of Water in the 200-nm to 200-µm Wavelength Region",
+    "source_type": "peer_reviewed",
+    "citation": "Hale and Querry (1973), Applied Optics 12(3), 555-563, doi:10.1364/AO.12.000555",
+    "url": "https://doi.org/10.1364/AO.12.000555",
+    "verification_status": "verified",
+    "verified_by": "Luicen",
+    "verified_date": "2026-08-11"
+  }
+]

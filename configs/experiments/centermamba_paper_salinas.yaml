@@ -1,0 +1,12 @@
+project:
+  split_seed: 48001
+dataset:
+  name: salinas
+  root: data/raw/salinas
+  split: data/splits/centermamba_paper/salinas/seed_48001/random_50shot.npz
+  standardizer: data/splits/centermamba_paper/salinas/seed_48001/full_scene_standardizer.npz
+  patch_size: 15
+  samples_per_class: 50
+  rare_class_samples: 15
+  normalization_scope: full_scene_paper_compatible
+  padding: zero_after_normalization

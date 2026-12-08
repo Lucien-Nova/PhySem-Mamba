@@ -1,0 +1,254 @@
+{
+  "status": "conditionally_approved_family_level",
+  "dataset": "honghu",
+  "fine_class_count": 22,
+  "task_family_count": 11,
+  "physical_evidence_group_count": 4,
+  "task_families": {
+    "allium vegetable": 0,
+    "bare ground": 1,
+    "brassica vegetable": 2,
+    "built surface": 3,
+    "covered crop": 4,
+    "crop vegetation": 5,
+    "dry crop residue": 6,
+    "legume crop": 7,
+    "lettuce vegetable": 8,
+    "root vegetable": 9,
+    "woody vegetation": 10
+  },
+  "physical_evidence_groups": {
+    "bare_or_dry_ground": 0,
+    "built_surface": 1,
+    "covered_mixed_vegetation": 2,
+    "green_vegetation": 3
+  },
+  "class_mapping": [
+    {
+      "class_id": 0,
+      "class_name": "Red roof",
+      "task_family": "built surface",
+      "task_family_id": 3,
+      "physical_evidence_group": "built_surface",
+      "physical_evidence_group_id": 1,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Road",
+      "task_family": "built surface",
+      "task_family_id": 3,
+      "physical_evidence_group": "built_surface",
+      "physical_evidence_group_id": 1,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 2,
+      "class_name": "Bare soil",
+      "task_family": "bare ground",
+      "task_family_id": 1,
+      "physical_evidence_group": "bare_or_dry_ground",
+      "physical_evidence_group_id": 0,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 3,
+      "class_name": "Cotton",
+      "task_family": "crop vegetation",
+      "task_family_id": 5,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 4,
+      "class_name": "Cotton firewood",
+      "task_family": "dry crop residue",
+      "task_family_id": 6,
+      "physical_evidence_group": "bare_or_dry_ground",
+      "physical_evidence_group_id": 0,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 5,
+      "class_name": "Rape",
+      "task_family": "crop vegetation",
+      "task_family_id": 5,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 6,
+      "class_name": "Chinese cabbage",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 7,
+      "class_name": "Pakchoi",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 8,
+      "class_name": "Cabbage",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 9,
+      "class_name": "Tuber mustard",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 10,
+      "class_name": "Brassica parachinensis",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 11,
+      "class_name": "Brassica chinensis",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 12,
+      "class_name": "Small Brassica chinensis",
+      "task_family": "brassica vegetable",
+      "task_family_id": 2,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 13,
+      "class_name": "Lactuca sativa",
+      "task_family": "lettuce vegetable",
+      "task_family_id": 8,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 14,
+      "class_name": "Celtuce",
+      "task_family": "lettuce vegetable",
+      "task_family_id": 8,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 15,
+      "class_name": "Film covered lettuce",
+      "task_family": "covered crop",
+      "task_family_id": 4,
+      "physical_evidence_group": "covered_mixed_vegetation",
+      "physical_evidence_group_id": 2,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 16,
+      "class_name": "Romaine lettuce",
+      "task_family": "lettuce vegetable",
+      "task_family_id": 8,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 17,
+      "class_name": "Carrot",
+      "task_family": "root vegetable",
+      "task_family_id": 9,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 18,
+      "class_name": "White radish",
+      "task_family": "root vegetable",
+      "task_family_id": 9,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 19,
+      "class_name": "Garlic sprout",
+      "task_family": "allium vegetable",
+      "task_family_id": 0,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 20,
+      "class_name": "Broad bean",
+      "task_family": "legume crop",
+      "task_family_id": 7,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    },
+    {
+      "class_id": 21,
+      "class_name": "Tree",
+      "task_family": "woody vegetation",
+      "task_family_id": 10,
+      "physical_evidence_group": "green_vegetation",
+      "physical_evidence_group_id": 3,
+      "fine_label_physical_supervision": false,
+      "fine_label_route": "visual_spatial_branch"
+    }
+  ],
+  "policy": {
+    "physical_supervision_scope": "family_or_material_only",
+    "fine_label_physical_targets": "forbidden_without_honghu_matched_spectroscopy",
+    "fine_label_classification": "visual_spatial_branch",
+    "uncertainty": "broad_soft_ranges_no_per_species_constants"
+  }
+}

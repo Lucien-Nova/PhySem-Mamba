@@ -1,0 +1,127 @@
+project:
+  name: PhySem-CenterMamba
+  run_name: toulouse_full
+  scientific_result: false
+  seed: 48001
+dataset:
+  split_index: 1
+  shots_per_class: 10
+  candidate_protocol: official_train_plus_buffered_pool
+  patch_size: 7
+  boundary_width: 3
+  batch_size: 32
+  validation_batch_size: 256
+  num_workers: 0
+  split_artifact_root: data/splits/toulouse/patch_07
+knowledge:
+  config: configs/knowledge/toulouse.yaml
+model:
+  visual_backbone: paper_centermamba_dsformer_hybrid
+  d_model: 96
+  text_dim: 768
+  max_bands: 512
+  scale_kernels:
+  - 1
+  - 3
+  - 5
+  visual_scan_layers: 1
+  spectral_scan_layers: 1
+  visual_scan_backend: native_mamba
+  spectral_scan_backend: native_delta_hook
+  pair_mode: predicted_top2
+  psb_hidden_dim: 192
+  paper_spectral_group_width: 8
+  paper_fusion_reduction: 2
+  mamba_d_state: 16
+  mamba_d_conv: 3
+  mamba_expand: 1
+  semantic_temperature: 0.07
+  fusion_alpha: 0.8
+  preliminary_residual: true
+  detach_attribute_selector: true
+  agss_gamma: 1.0
+  agss_eta: 0.2
+  dropout: 0.0
+  paper_normalization: batch
+  paper_stem_normalization: batch
+  paper_context_normalization: batch
+  visual_projection:
+    mode: train_center_pca
+    artifact: data/processed/toulouse/train_center_pca/patch07/split01_10shot_pca64.npz
+    components: 64
+  semantic_fusion_mode: zero_init_residual
+  boundary_router_fusion_mode: zero_init_residual
+  robust_embed_dim: 128
+  robust_depth: 6
+  robust_heads: 8
+  robust_kernel_size: 3
+  robust_keep_ratio: 0.4
+  robust_group_num: 4
+  ablation_variant: a7
+  enable_agss: true
+  enable_semantic_fusion: true
+  enable_semantic_boundary_router: true
+  explicit_boundary_head: false
+  physical_control: exact
+optimization:
+  optimizer: adamw
+  backbone_learning_rate: 0.0001
+  new_module_learning_rate: 0.0003
+  weight_decay: 0.01
+  gradient_clip_norm: 10.0
+  checkpoint_interval: 50
+  device: cuda:0
+  phases:
+  - name: visual_warmup
+    steps: 300
+    validation_interval: 300
+    loss_weights:
+      classification: 1.0
+      attribute: 0.0
+      evidence: 0.0
+      margin: 0.0
+      boundary: 0.0
+      prototype: 0.0
+      counterfactual: 0.0
+  - name: wavelength_semantic_alignment
+    steps: 300
+    validation_interval: 300
+    loss_weights:
+      classification: 1.0
+      attribute: 0.2
+      evidence: 0.0
+      margin: 0.0
+      boundary: 0.0
+      prototype: 0.1
+      counterfactual: 0.1
+    counterfactual_margin: 0.02
+    counterfactual_controls:
+    - index_only
+    - shuffled
+    - attribute_swapped
+    - wrong_interval
+  - name: evidence_boundary_calibration
+    steps: 400
+    validation_interval: 400
+    loss_weights:
+      classification: 1.0
+      attribute: 0.2
+      evidence: 0.05
+      margin: 0.05
+      boundary: 0.2
+      prototype: 0.1
+      counterfactual: 0.1
+    counterfactual_margin: 0.02
+    counterfactual_controls:
+    - index_only
+    - shuffled
+    - attribute_swapped
+    - wrong_interval
+  training_augmentation:
+    spectral_smooth_std: 0.04
+    spectral_offset_std: 0.02
+    spatial_dihedral: false
+output:
+  directory: outputs/toulouse_full/checkpoints
+  log: outputs/toulouse_full/training_log.jsonl
+  report: outputs/toulouse_full/training_report.json

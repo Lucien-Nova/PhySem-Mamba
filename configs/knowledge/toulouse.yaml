@@ -1,0 +1,17 @@
+dataset: toulouse
+classes: knowledge/reviewed/toulouse.json
+sources: knowledge/reviewed/sources.json
+scientific_use_enabled: true
+text_encoder:
+  model_id: sentence-transformers/all-mpnet-base-v2
+  revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+  license: Apache-2.0
+  pooling: attention_mask_mean
+  normalize: true
+  max_length: 256
+  dimension: 768
+  frozen: true
+embedding_cache:
+  class: knowledge/reviewed/toulouse_class_embeddings_all_mpnet_base_v2.npz
+  attribute: knowledge/reviewed/toulouse_attribute_embeddings_all_mpnet_base_v2.npz
+report: outputs/logs/toulouse_text_embedding_cache.json

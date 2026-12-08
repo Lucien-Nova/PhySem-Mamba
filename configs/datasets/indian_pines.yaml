@@ -1,0 +1,36 @@
+dataset_name: indian_pines
+role: agricultural_auxiliary
+raw_root: data/raw/indian_pines
+metadata:
+  expected_shape_hwb:
+  - 145
+  - 145
+  - 200
+  expected_num_classes: 16
+  wavelength_trust_level: unavailable
+  physical_experiments_enabled: false
+stage2:
+  patch_size: 13
+  block_size: 21
+  fractions:
+  - 0.5
+  - 0.2
+  - 0.3
+  split_seeds:
+  - 24001
+  - 24002
+  - 24003
+  - 24004
+  - 24005
+  shots_per_class:
+  - 5
+  - 10
+  - 20
+  expected_shots_per_class:
+  - 5
+  - 10
+  - 20
+  shot_seed_offset: 100000
+  min_train_per_class: 20
+  min_eval_per_class: 10
+  max_attempts: 2000

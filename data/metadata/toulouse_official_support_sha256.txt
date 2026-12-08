@@ -1,0 +1,22 @@
+# Toulouse ground truth, eight default splits, and spectral BBL metadata.
+# Source: https://github.com/Romain3Ch216/TlseHypDataSet
+# Fixed revision: 6fb50c53dc06e0a81dabb77f47cf69844bddf4d1
+# Retrieved: 2026-08-11
+# The upstream LICENSE.txt is empty at this revision. The dataset landing page
+# states CC-BY-NC-2.0-FR; retain this provenance and review usage terms before
+# release. These hashes pin only official data/metadata files, not source code.
+
+09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2  data/raw/toulouse/TlseHypDataSet/ground_truth/ground_truth.cpg
+106806696f0d042e87cff3f19931402977dc59be7e540821d89320dd981759ea  data/raw/toulouse/TlseHypDataSet/ground_truth/ground_truth.dbf
+92aa5d841de768e53e49fe4e44f90fd2326c780055f3988d6fd3b83c2f3f4ccb  data/raw/toulouse/TlseHypDataSet/ground_truth/ground_truth.prj
+a979c2a5125d5a0e38ab0436593f337e62375e4ab8ab66b069cdd6b45fdadb02  data/raw/toulouse/TlseHypDataSet/ground_truth/ground_truth.shp
+7412fb16c2c358e4193b3adb58af5d013bf85ed89d40615d3510a8dd7d6f4659  data/raw/toulouse/TlseHypDataSet/ground_truth/ground_truth.shx
+8f5bcbb47d06259638bbf75a4f1eec4d39493c842908d5182aa3dd6607361181  data/raw/toulouse/TlseHypDataSet/default_splits/split_1.pkl
+a123260b46c64c3a8e9ef99da3a2d745f5955a3ef496340c4d169fbc5b932007  data/raw/toulouse/TlseHypDataSet/default_splits/split_2.pkl
+0178dac788f9a84611bd3eaec76bceaf240d8bb43a9487f85cc59ef24969ea7d  data/raw/toulouse/TlseHypDataSet/default_splits/split_3.pkl
+1f543cd06c00631d9bb54891f92d8ab35ad39dd51cffd80c6646c987c7c1793d  data/raw/toulouse/TlseHypDataSet/default_splits/split_4.pkl
+f0c0e06564b9b9ae2c11738ee2f8573bd527ebe093102b30ba5d72858be7088d  data/raw/toulouse/TlseHypDataSet/default_splits/split_5.pkl
+78a23faed00bf666922d419ef4f9b8b19adba2d9a10bc7f19c44b0299af9cc9a  data/raw/toulouse/TlseHypDataSet/default_splits/split_6.pkl
+6e2955832838c0f6154801498eb9b862f1979c370a777d02fefa12e3f1d19399  data/raw/toulouse/TlseHypDataSet/default_splits/split_7.pkl
+faed40d678c92fc6180e4c606aa3fe1ee676e275942d98f0f2b48d375c72563f  data/raw/toulouse/TlseHypDataSet/default_splits/split_8.pkl
+5dcb2b05938d21390af4541d20b1f02b8310667f5918ef7b8866a569d4a459cf  data/raw/toulouse/TlseHypDataSet/metadata/tlse_metadata.txt

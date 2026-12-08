@@ -1,0 +1,55 @@
+dataset_name: toulouse
+role: primary
+raw_root: data/raw/toulouse
+upload_destination: data/raw/toulouse
+source:
+  official_page: https://www.toulouse-hyperspectral-data-set.com/
+  official_imagery_catalogue: https://camcatt.sedoo.fr/catalogue/
+  official_ground_truth: https://github.com/Romain3Ch216/TlseHypDataSet/tree/main/TlseHypDataSet/ground_truth
+  official_loader: https://github.com/Romain3Ch216/TlseHypDataSet
+license:
+  landing_page: CC-BY-NC-2.0-FR
+  raw_tile_terms_review_required: true
+required_upload:
+  image_tiles:
+  - 1b
+  - 1c
+  - 1d
+  - 1e
+  - 3a
+  - 3d
+  - 3e
+  - 5c
+  - 9c
+  image_format: ENVI_BSQ_with_matching_HDR
+  ground_truth: required
+  official_standard_splits: required
+  original_archives: keep_when_available
+  one_dimensional_version_only: forbidden_for_final_experiments
+metadata:
+  expected_final_band_count: 310
+  expected_original_band_count: 420
+  wavelength_requirement: original_per_tile_envi_header
+  wavelength_trust_minimum: A
+  reflectance_scale_factor: 10000
+  bad_band_list_source: TlseHypDataSet/metadata/tlse_metadata.txt
+stage2:
+  official_split_count: 8
+  patch_size: 15
+  shots_per_class:
+  - 5
+  - 10
+  - 20
+  shot_seed_offset: 31000
+  normalization_scope: selected_k_shot_only
+  coordinate_reference_system: EPSG:32631
+t1_protocol:
+  name: official_train_plus_buffered_pool
+  rationale: retain all eight official splits while preserving patch-disjoint evaluation
+  shots_per_class:
+  - 5
+  - 10
+  - 20
+  shot_seed_offset: 41000
+  normalization_scope: selected_t1_k_shot_only
+  report: outputs/logs/toulouse_t1_prepare.json

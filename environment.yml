@@ -1,0 +1,29 @@
+name: PhySem-CenterMamba
+channels:
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  # Native selective-scan build toolchain. mamba-ssm itself is installed by
+  # scripts/build_native_mamba.sh after PyTorch is present.
+  - cuda-nvcc=12.8.93
+  - gcc_linux-64=11.2.0
+  - gxx_linux-64=11.2.0
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.11.0+cu128
+      - einops==0.8.1
+      - huggingface-hub==1.27.0
+      - matplotlib>=3.9,<4.0
+      - ninja==1.13.0
+      - numpy>=2.0,<3.0
+      - packaging>=25.0,<26.0
+      - PyYAML>=6.0,<7.0
+      - scikit-learn>=1.6,<2.0
+      - scipy>=1.14,<2.0
+      - socksio==1.0.0
+      - transformers==5.15.0
+      - pytest>=9.0,<10.0
+      - -e .

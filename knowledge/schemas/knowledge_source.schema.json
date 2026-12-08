@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://physem.local/schemas/knowledge_source.schema.json",
+  "title": "PhySem-CenterMamba knowledge source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "title",
+    "source_type",
+    "citation",
+    "url",
+    "verification_status",
+    "verified_by",
+    "verified_date"
+  ],
+  "properties": {
+    "source_id": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "source_type": {
+      "enum": [
+        "peer_reviewed",
+        "official_documentation",
+        "book",
+        "dataset_documentation",
+        "llm_draft"
+      ]
+    },
+    "citation": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "minLength": 1},
+    "verification_status": {"enum": ["draft", "verified", "rejected"]},
+    "verified_by": {"type": ["string", "null"]},
+    "verified_date": {
+      "type": ["string", "null"],
+      "format": "date"
+    }
+  }
+}

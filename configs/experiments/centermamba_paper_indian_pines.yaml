@@ -1,0 +1,12 @@
+project:
+  split_seed: 48001
+dataset:
+  name: indian_pines
+  root: data/raw/indian_pines
+  split: data/splits/centermamba_paper/indian_pines/seed_48001/random_50shot.npz
+  standardizer: data/splits/centermamba_paper/indian_pines/seed_48001/full_scene_standardizer.npz
+  patch_size: 13
+  samples_per_class: 50
+  rare_class_samples: 15
+  normalization_scope: full_scene_paper_compatible
+  padding: zero_after_normalization

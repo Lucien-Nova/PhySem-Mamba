@@ -1,0 +1,12 @@
+project:
+  split_seed: 48001
+dataset:
+  name: pavia_university
+  root: data/raw/pavia_university
+  split: data/splits/centermamba_paper/pavia_university/seed_48001/random_50shot.npz
+  standardizer: data/splits/centermamba_paper/pavia_university/seed_48001/full_scene_standardizer.npz
+  patch_size: 11
+  samples_per_class: 50
+  rare_class_samples: 15
+  normalization_scope: full_scene_paper_compatible
+  padding: zero_after_normalization

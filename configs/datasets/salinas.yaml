@@ -1,0 +1,82 @@
+dataset_name: salinas
+role: agricultural_auxiliary
+raw_root: data/raw/salinas
+upload_destination: data/raw/salinas
+source:
+  official_scene_page: https://www.ehu.eus/ccwintco/index.php/Hyperspectral_Remote_Sensing_Scenes
+  official_corrected_cube: https://www.ehu.eus/ccwintco/uploads/a/a3/Salinas_corrected.mat
+  official_ground_truth: https://www.ehu.eus/ccwintco/uploads/f/fa/Salinas_gt.mat
+  official_aviris_portal: https://aviris.jpl.nasa.gov/dataportal/
+  automated_access_note: The legacy UPV/EHU endpoints returned HTTP 403 to command-line
+    requests on 2026-08-05 and again on 2026-08-10.
+  downloaded_mirror:
+    repository: https://github.com/gokriznastic/HybridSN
+    commit: 8e9fd37cdcbff5f9717433cddb83f5215f9ec54e
+    path: data
+    verification: Commit-pinned raw content ETags and byte lengths matched independent
+      copies in tanmay-ty/SpectralNET and Pancakerr/HybridSN.
+required_upload:
+  original_cube: Salinas.mat
+  corrected_cube: Salinas_corrected.mat
+  ground_truth: Salinas_gt.mat
+  original_archive: keep_when_available
+  scene_original_envi_header: strongly_preferred
+  matched_aviris_band_center_file: required_if_header_is_absent
+metadata:
+  expected_shape_hwb:
+  - 512
+  - 217
+  - 204
+  expected_original_band_count: 224
+  expected_final_band_count: 204
+  removed_source_band_ids_1_based:
+  - 108
+  - 109
+  - 110
+  - 111
+  - 112
+  - 154
+  - 155
+  - 156
+  - 157
+  - 158
+  - 159
+  - 160
+  - 161
+  - 162
+  - 163
+  - 164
+  - 165
+  - 166
+  - 167
+  - 224
+  removed_band_mapping_evidence: 'Verified by exact full-array equality: deleting
+    these bands from Salinas.mat reproduces all 22,665,216 values in Salinas_corrected.mat.'
+  wavelength_policy: Never derive wavelengths with linspace. Without a scene header
+    or a strictly matched official AVIRIS calibration, physical experiments are disabled
+    and Salinas is treated as a conventional auxiliary dataset.
+stage2:
+  patch_size: 15
+  block_size: 21
+  fractions:
+  - 0.5
+  - 0.2
+  - 0.3
+  split_seeds:
+  - 21001
+  - 21002
+  - 21003
+  - 21005
+  - 21006
+  shots_per_class:
+  - 5
+  - 10
+  - 20
+  expected_shots_per_class:
+  - 5
+  - 10
+  - 20
+  shot_seed_offset: 100000
+  min_train_per_class: 20
+  min_eval_per_class: 10
+  max_attempts: 2000

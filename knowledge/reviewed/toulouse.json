@@ -1,0 +1,1158 @@
+[
+  {
+    "class_id": 0,
+    "class_name": "Orange tile",
+    "superclass": "built surface",
+    "material_attributes": [
+      "red mineral roof"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      1,
+      6
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 1,
+    "class_name": "Dark tile",
+    "superclass": "built surface",
+    "material_attributes": [
+      "dark mineral roof"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      2,
+      0
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 2,
+    "class_name": "Slate",
+    "superclass": "built surface",
+    "material_attributes": [
+      "dark mineral roof"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      3,
+      1
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 3,
+    "class_name": "Clear fiber cement",
+    "superclass": "built surface",
+    "material_attributes": [
+      "bright cement"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      4,
+      2
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 4,
+    "class_name": "Dark fiber cement",
+    "superclass": "built surface",
+    "material_attributes": [
+      "dark cement"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      5,
+      3
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 5,
+    "class_name": "Sheet metal - dark painted sheet metal",
+    "superclass": "built surface",
+    "material_attributes": [
+      "dark coating"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Painted-sheet response is coating-dependent. If an exposed hydrocarbon polymer binder materially contributes and is not optically dominated by pigment, mineral filler, weathering products, substrate, moisture, or shadow, a C-H-related feature may occur near 1.73 µm.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.3,
+        "source_id": "garaba_plastics_2018"
+      }
+    ],
+    "spatial_attributes": [
+      "linear or contiguous built-surface region"
+    ],
+    "confusable_classes": [
+      6,
+      4
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 6,
+    "class_name": "Clear painted sheet metal",
+    "superclass": "built surface",
+    "material_attributes": [
+      "bright coating"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Painted-sheet response is coating-dependent. If an exposed hydrocarbon polymer binder materially contributes and is not optically dominated by pigment, mineral filler, weathering products, substrate, moisture, or shadow, a C-H-related feature may occur near 1.73 µm.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.3,
+        "source_id": "garaba_plastics_2018"
+      }
+    ],
+    "spatial_attributes": [
+      "linear or contiguous built-surface region"
+    ],
+    "confusable_classes": [
+      0,
+      5
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 7,
+    "class_name": "Dark asphalt",
+    "superclass": "built surface",
+    "material_attributes": [
+      "asphalt dark"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Dark asphalt is assigned a weak low-VNIR prior only: freshness, binder-to-aggregate ratio, particle size, moisture, aging, illumination, and shadow can change the continuum.",
+        "range_nm": [
+          450.0,
+          900.0
+        ],
+        "response_type": "low_reflectance",
+        "confidence": 0.25,
+        "source_id": "herold_asphalt_2008"
+      },
+      {
+        "text": "A C-H-related feature near 1.73 µm is a conditional asphalt hypothesis, not a universal signature; binder and aggregate composition, pigments, surface treatment, grain size, moisture, aging, and shadow may shift or mask it.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.3,
+        "source_id": "herold_asphalt_2008"
+      }
+    ],
+    "spatial_attributes": [
+      "linear or contiguous built-surface region"
+    ],
+    "confusable_classes": [
+      8,
+      25
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 8,
+    "class_name": "Red asphalt",
+    "superclass": "built surface",
+    "material_attributes": [
+      "asphalt red"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "A C-H-related feature near 1.73 µm is a conditional asphalt hypothesis, not a universal signature; binder and aggregate composition, pigments, surface treatment, grain size, moisture, aging, and shadow may shift or mask it.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.3,
+        "source_id": "herold_asphalt_2008"
+      }
+    ],
+    "spatial_attributes": [
+      "linear or contiguous built-surface region"
+    ],
+    "confusable_classes": [
+      9,
+      7
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 9,
+    "class_name": "Beige asphalt",
+    "superclass": "built surface",
+    "material_attributes": [
+      "asphalt bright"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "A C-H-related feature near 1.73 µm is a conditional asphalt hypothesis, not a universal signature; binder and aggregate composition, pigments, surface treatment, grain size, moisture, aging, and shadow may shift or mask it.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.3,
+        "source_id": "herold_asphalt_2008"
+      }
+    ],
+    "spatial_attributes": [
+      "linear or contiguous built-surface region"
+    ],
+    "confusable_classes": [
+      10,
+      8
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 10,
+    "class_name": "Green painted asphalt",
+    "superclass": "built surface",
+    "material_attributes": [
+      "green coating"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Painted-pavement response is coating-dependent. If an exposed hydrocarbon polymer binder materially contributes and is not optically dominated by pigment, mineral filler, weathering products, substrate, moisture, or shadow, a C-H-related feature may occur near 1.73 µm.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.3,
+        "source_id": "garaba_plastics_2018"
+      }
+    ],
+    "spatial_attributes": [
+      "linear or contiguous built-surface region"
+    ],
+    "confusable_classes": [
+      11,
+      9
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 11,
+    "class_name": "White road marking",
+    "superclass": "built surface",
+    "material_attributes": [
+      "bright mineral"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "thin linear or block marking on pavement"
+    ],
+    "confusable_classes": [
+      12,
+      10
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 12,
+    "class_name": "Cement",
+    "superclass": "built surface",
+    "material_attributes": [
+      "bright cement"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      13,
+      11
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 13,
+    "class_name": "Brown paving stone",
+    "superclass": "built surface",
+    "material_attributes": [
+      "red mineral"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      14,
+      12
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 14,
+    "class_name": "Clear paving stone",
+    "superclass": "built surface",
+    "material_attributes": [
+      "bright mineral"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      24,
+      13
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 15,
+    "class_name": "Clear plastic cover",
+    "superclass": "synthetic polymer surface",
+    "material_attributes": [
+      "polymer cover"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "For clear plastic cover, confirm PE, PP, PVC, or other film family and thickness; transparent-film pixels can be strongly mixed with the underlying material. Applies only when an exposed hydrocarbon polymer materially contributes to the pixel. A C-H-related feature may occur near 1.73 µm, but polymer family, additives, pigments, fillers, coatings, substrate or infill, weathering, moisture, shadow, and sub-pixel mixing can shift, weaken, or mask it.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "garaba_plastics_2018"
+      },
+      {
+        "text": "For clear plastic cover, confirm PE, PP, PVC, or other film family and thickness; transparent-film pixels can be strongly mixed with the underlying material. Applies only when an exposed hydrocarbon polymer materially contributes to the pixel. A C-H-related feature may occur near 2.313 µm, but polymer family, additives, pigments, fillers, coatings, substrate or infill, weathering, moisture, shadow, and sub-pixel mixing can shift, weaken, or mask it.",
+        "range_nm": [
+          2280.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "garaba_plastics_2018"
+      }
+    ],
+    "spatial_attributes": [
+      "regular manufactured surface or facility"
+    ],
+    "confusable_classes": [
+      16,
+      17
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 16,
+    "class_name": "Synthetic track",
+    "superclass": "synthetic polymer surface",
+    "material_attributes": [
+      "polymer track"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Synthetic tracks may contain EPDM, SBR, polyurethane, or composite systems and must not be assumed equivalent to marine PE or PP plastics. Applies only when an exposed hydrocarbon polymer materially contributes to the pixel. A C-H-related feature may occur near 1.73 µm, but polymer family, additives, pigments, fillers, coatings, substrate or infill, weathering, moisture, shadow, and sub-pixel mixing can shift, weaken, or mask it.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "garaba_plastics_2018"
+      },
+      {
+        "text": "Synthetic tracks may contain EPDM, SBR, polyurethane, or composite systems and must not be assumed equivalent to marine PE or PP plastics. Applies only when an exposed hydrocarbon polymer materially contributes to the pixel. A C-H-related feature may occur near 2.313 µm, but polymer family, additives, pigments, fillers, coatings, substrate or infill, weathering, moisture, shadow, and sub-pixel mixing can shift, weaken, or mask it.",
+        "range_nm": [
+          2280.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "garaba_plastics_2018"
+      }
+    ],
+    "spatial_attributes": [
+      "regular manufactured surface or facility"
+    ],
+    "confusable_classes": [
+      17,
+      15
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 17,
+    "class_name": "Synthetic grass",
+    "superclass": "synthetic polymer surface",
+    "material_attributes": [
+      "polymer grass"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Synthetic-grass blades may be PE, PP, or PA, while rubber or sand infill, backing, moisture, and shadow can dominate the pixel. Applies only when an exposed hydrocarbon polymer materially contributes to the pixel. A C-H-related feature may occur near 1.73 µm, but polymer family, additives, pigments, fillers, coatings, substrate or infill, weathering, moisture, shadow, and sub-pixel mixing can shift, weaken, or mask it.",
+        "range_nm": [
+          1680.0,
+          1760.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "garaba_plastics_2018"
+      },
+      {
+        "text": "Synthetic-grass blades may be PE, PP, or PA, while rubber or sand infill, backing, moisture, and shadow can dominate the pixel. Applies only when an exposed hydrocarbon polymer materially contributes to the pixel. A C-H-related feature may occur near 2.313 µm, but polymer family, additives, pigments, fillers, coatings, substrate or infill, weathering, moisture, shadow, and sub-pixel mixing can shift, weaken, or mask it.",
+        "range_nm": [
+          2280.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "garaba_plastics_2018"
+      }
+    ],
+    "spatial_attributes": [
+      "regular manufactured surface or facility"
+    ],
+    "confusable_classes": [
+      15,
+      16
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 18,
+    "class_name": "Healthy grass",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "vegetation healthy"
+    ],
+    "biophysical_attributes": [
+      "pigment, internal leaf structure, canopy water, phenology, and shadow"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Green chlorophyll-bearing tissue absorbs red light; response depends on chlorophyll content, canopy structure, soil background, shadow, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          640.0,
+          680.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "The red-edge transition from red absorption to near-infrared leaf scattering occurs in this interval and remains canopy- and background-dependent.",
+        "range_nm": [
+          680.0,
+          750.0
+        ],
+        "response_type": "positive_slope",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "Vegetation liquid water contributes absorption near 1.24 µm; depth varies with canopy water content, leaf and canopy structure, dry matter, soil background, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          1220.0,
+          1260.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.6,
+        "source_id": "gao_ndwi_1996"
+      }
+    ],
+    "spatial_attributes": [
+      "irregular vegetated canopy texture"
+    ],
+    "confusable_classes": [
+      19,
+      31
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 19,
+    "class_name": "Stressed grass",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "vegetation stressed"
+    ],
+    "biophysical_attributes": [
+      "pigment, internal leaf structure, canopy water, phenology, and shadow"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Green chlorophyll-bearing tissue absorbs red light; response depends on chlorophyll content, canopy structure, soil background, shadow, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          640.0,
+          680.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "For stressed or senescent vegetation the red edge may shift toward shorter wavelengths, weaken, or become indistinct. The red-edge transition from red absorption to near-infrared leaf scattering occurs in this interval and remains canopy- and background-dependent.",
+        "range_nm": [
+          680.0,
+          750.0
+        ],
+        "response_type": "positive_slope",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "Vegetation liquid water contributes absorption near 1.24 µm; depth varies with canopy water content, leaf and canopy structure, dry matter, soil background, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          1220.0,
+          1260.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.6,
+        "source_id": "gao_ndwi_1996"
+      }
+    ],
+    "spatial_attributes": [
+      "irregular vegetated canopy texture"
+    ],
+    "confusable_classes": [
+      20,
+      18
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 20,
+    "class_name": "Tree",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "vegetation woody"
+    ],
+    "biophysical_attributes": [
+      "pigment, canopy water, species, leaf area, crown structure, phenology, and crown shadow"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Green chlorophyll-bearing tissue absorbs red light; response depends on chlorophyll content, canopy structure, soil background, shadow, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          640.0,
+          680.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "The red-edge transition from red absorption to near-infrared leaf scattering occurs in this interval and remains canopy- and background-dependent.",
+        "range_nm": [
+          680.0,
+          750.0
+        ],
+        "response_type": "positive_slope",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "Vegetation liquid water contributes absorption near 1.24 µm; depth varies with canopy water content, leaf and canopy structure, dry matter, soil background, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          1220.0,
+          1260.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.6,
+        "source_id": "gao_ndwi_1996"
+      }
+    ],
+    "spatial_attributes": [
+      "irregular vegetated canopy texture"
+    ],
+    "confusable_classes": [
+      26,
+      19
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 21,
+    "class_name": "Bare soil",
+    "superclass": "natural mineral surface",
+    "material_attributes": [
+      "soil"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Ferric-iron-bearing soils or rocks may show a broad electronic absorption near 0.9 micrometres.",
+        "range_nm": [
+          850.0,
+          950.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.45,
+        "source_id": "usgs_spectral_library_v7"
+      },
+      {
+        "text": "Clay, hydroxyl, or carbonate minerals may produce composition-dependent SWIR absorption.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.4,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "irregular granular or exposed-ground texture"
+    ],
+    "confusable_classes": [
+      22,
+      23
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 22,
+    "class_name": "Gravels",
+    "superclass": "natural mineral surface",
+    "material_attributes": [
+      "rock"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Ferric-iron-bearing soils or rocks may show a broad electronic absorption near 0.9 micrometres.",
+        "range_nm": [
+          850.0,
+          950.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.45,
+        "source_id": "usgs_spectral_library_v7"
+      },
+      {
+        "text": "Clay, hydroxyl, or carbonate minerals may produce composition-dependent SWIR absorption.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.4,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "irregular granular or exposed-ground texture"
+    ],
+    "confusable_classes": [
+      23,
+      21
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 23,
+    "class_name": "Rocks",
+    "superclass": "natural mineral surface",
+    "material_attributes": [
+      "rock"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Ferric-iron-bearing soils or rocks may show a broad electronic absorption near 0.9 micrometres.",
+        "range_nm": [
+          850.0,
+          950.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.45,
+        "source_id": "usgs_spectral_library_v7"
+      },
+      {
+        "text": "Clay, hydroxyl, or carbonate minerals may produce composition-dependent SWIR absorption.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.4,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "irregular granular or exposed-ground texture"
+    ],
+    "confusable_classes": [
+      21,
+      22
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 24,
+    "class_name": "Green porous concrete",
+    "superclass": "built surface",
+    "material_attributes": [
+      "green mineral"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      25,
+      14
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 25,
+    "class_name": "Red porous concrete",
+    "superclass": "built surface",
+    "material_attributes": [
+      "red mineral"
+    ],
+    "biophysical_attributes": [],
+    "spectral_attributes": [
+      {
+        "text": "Composition-dependent narrow or compound SWIR absorption may occur within this interval: Al-OH or clay commonly lies near 2.20 µm, while Mg-OH and carbonate responses can occur near 2.30–2.35 µm. Presence and position depend on the specific mineral phase, carbonation, filler, moisture, weathering, and mixing; this is not one broad universal band.",
+        "range_nm": [
+          2150.0,
+          2350.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.35,
+        "source_id": "usgs_spectral_library_v7"
+      }
+    ],
+    "spatial_attributes": [
+      "regular roof, pavement, or manufactured mineral surface"
+    ],
+    "confusable_classes": [
+      7,
+      24
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 26,
+    "class_name": "Seaweed",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "seaweed"
+    ],
+    "biophysical_attributes": [
+      "photosynthetic pigment and tissue water"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Pure-water absorption rises strongly into the NIR, so water-associated seaweed pixels usually have low water-leaving reflectance; exposure or submergence, pigment composition, water depth, turbidity, bottom background, glint, adjacency, and atmospheric correction can alter the response.",
+        "range_nm": [
+          750.0,
+          1000.0
+        ],
+        "response_type": "low_reflectance",
+        "confidence": 0.45,
+        "source_id": "hale_querry_water_1973"
+      }
+    ],
+    "spatial_attributes": [
+      "patches associated with water margins or shallow water"
+    ],
+    "confusable_classes": [
+      27,
+      28
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 27,
+    "class_name": "Water - swimming pool",
+    "superclass": "water",
+    "material_attributes": [
+      "water pool"
+    ],
+    "biophysical_attributes": [
+      "water absorption, turbidity, depth, and bottom contribution"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Pure-water absorption rises strongly into the NIR, so water-leaving reflectance is usually low; glint, suspended matter, shallow bottom or pool-lining reflectance, adjacency, water depth, and atmospheric-correction residuals can alter it.",
+        "range_nm": [
+          750.0,
+          1000.0
+        ],
+        "response_type": "low_reflectance",
+        "confidence": 0.65,
+        "source_id": "hale_querry_water_1973"
+      },
+      {
+        "text": "Pure water has a near-970-nm absorption feature; apparent depth depends on glint, suspended matter, water depth, shallow bottom or pool lining, adjacency, and atmospheric-correction residuals.",
+        "range_nm": [
+          930.0,
+          990.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "hale_querry_water_1973"
+      }
+    ],
+    "spatial_attributes": [
+      "spatially smooth water surface"
+    ],
+    "confusable_classes": [
+      28,
+      26
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 28,
+    "class_name": "Water",
+    "superclass": "water",
+    "material_attributes": [
+      "water"
+    ],
+    "biophysical_attributes": [
+      "water absorption, turbidity, depth, and bottom contribution"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Pure-water absorption rises strongly into the NIR, so water-leaving reflectance is usually low; glint, suspended matter, shallow bottom or pool-lining reflectance, adjacency, water depth, and atmospheric-correction residuals can alter it.",
+        "range_nm": [
+          750.0,
+          1000.0
+        ],
+        "response_type": "low_reflectance",
+        "confidence": 0.65,
+        "source_id": "hale_querry_water_1973"
+      },
+      {
+        "text": "Pure water has a near-970-nm absorption feature; apparent depth depends on glint, suspended matter, water depth, shallow bottom or pool lining, adjacency, and atmospheric-correction residuals.",
+        "range_nm": [
+          930.0,
+          990.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.55,
+        "source_id": "hale_querry_water_1973"
+      }
+    ],
+    "spatial_attributes": [
+      "spatially smooth water surface"
+    ],
+    "confusable_classes": [
+      26,
+      27
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 29,
+    "class_name": "Sorgho",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "vegetation crop"
+    ],
+    "biophysical_attributes": [
+      "pigment, canopy water, growth stage, senescence, canopy closure, and soil background"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Green chlorophyll-bearing tissue absorbs red light; response depends on chlorophyll content, canopy structure, soil background, shadow, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          640.0,
+          680.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "The red-edge transition from red absorption to near-infrared leaf scattering occurs in this interval and remains canopy- and background-dependent.",
+        "range_nm": [
+          680.0,
+          750.0
+        ],
+        "response_type": "positive_slope",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "Vegetation liquid water contributes absorption near 1.24 µm; depth varies with canopy water content, leaf and canopy structure, dry matter, soil background, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          1220.0,
+          1260.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.6,
+        "source_id": "gao_ndwi_1996"
+      }
+    ],
+    "spatial_attributes": [
+      "agricultural field with row or parcel structure"
+    ],
+    "confusable_classes": [
+      30,
+      26
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 30,
+    "class_name": "Wheat",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "vegetation crop"
+    ],
+    "biophysical_attributes": [
+      "pigment, canopy water, growth stage, senescence, canopy closure, and soil background"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Green chlorophyll-bearing tissue absorbs red light; response depends on chlorophyll content, canopy structure, soil background, shadow, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          640.0,
+          680.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "The red-edge transition from red absorption to near-infrared leaf scattering occurs in this interval and remains canopy- and background-dependent.",
+        "range_nm": [
+          680.0,
+          750.0
+        ],
+        "response_type": "positive_slope",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "Vegetation liquid water contributes absorption near 1.24 µm; depth varies with canopy water content, leaf and canopy structure, dry matter, soil background, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          1220.0,
+          1260.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.6,
+        "source_id": "gao_ndwi_1996"
+      }
+    ],
+    "spatial_attributes": [
+      "agricultural field with row or parcel structure"
+    ],
+    "confusable_classes": [
+      31,
+      29
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "class_id": 31,
+    "class_name": "Field bean",
+    "superclass": "vegetation",
+    "material_attributes": [
+      "vegetation crop"
+    ],
+    "biophysical_attributes": [
+      "pigment, canopy water, growth stage, senescence, canopy closure, and soil background"
+    ],
+    "spectral_attributes": [
+      {
+        "text": "Green chlorophyll-bearing tissue absorbs red light; response depends on chlorophyll content, canopy structure, soil background, shadow, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          640.0,
+          680.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "The red-edge transition from red absorption to near-infrared leaf scattering occurs in this interval and remains canopy- and background-dependent.",
+        "range_nm": [
+          680.0,
+          750.0
+        ],
+        "response_type": "positive_slope",
+        "confidence": 0.65,
+        "source_id": "knipling_vegetation_1970"
+      },
+      {
+        "text": "Vegetation liquid water contributes absorption near 1.24 µm; depth varies with canopy water content, leaf and canopy structure, dry matter, soil background, phenology, and atmospheric-correction residuals.",
+        "range_nm": [
+          1220.0,
+          1260.0
+        ],
+        "response_type": "absorption",
+        "confidence": 0.6,
+        "source_id": "gao_ndwi_1996"
+      }
+    ],
+    "spatial_attributes": [
+      "agricultural field with row or parcel structure"
+    ],
+    "confusable_classes": [
+      18,
+      30
+    ],
+    "review_status": "reviewed"
+  }
+]

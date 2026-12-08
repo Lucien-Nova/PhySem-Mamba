@@ -1,0 +1,57 @@
+project:
+  name: PhySem-CenterMamba
+  run_name: honghu_t14_family_boundary_patch15
+  scientific_scope: formal_validation_only
+  seed: 48001
+dataset:
+  raw_root: data/raw/whu_hi/WHU-Hi-HongHu
+  split_root: data/splits/honghu/patch_15
+  split_index: 1
+  shots_per_class: 10
+  patch_size: 15
+  batch_size: 22
+  validation_batch_size: 128
+  validation_per_class: 50
+  validation_seed: 48992
+knowledge:
+  supervision: knowledge/reviewed/honghu_family_supervision.json
+  physical_group_count: 4
+model:
+  visual_backbone: paper_centermamba
+  preliminary_residual: true
+  d_model: 32
+  text_dim: 768
+  max_bands: 512
+  scale_kernels: [1, 3, 5]
+  visual_context_branch_mask: [true, true, true]
+  visual_scan_layers: 1
+  spectral_scan_layers: 1
+  visual_scan_backend: native_mamba
+  spectral_scan_backend: native_delta_hook
+  pair_mode: predicted_top2
+  psb_hidden_dim: 64
+  paper_spectral_group_width: 8
+  paper_fusion_reduction: 2
+  mamba_d_state: 8
+  mamba_d_conv: 3
+  mamba_expand: 1
+  dropout: 0.0
+  enable_agss: false
+  enable_semantic_fusion: false
+  enable_semantic_boundary_router: false
+  enable_class_evidence_fusion: false
+  physical_group_count: 0
+optimization:
+  device: cuda:0
+  steps: 500
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  gradient_clip_norm: 10.0
+  physical_group_loss_weight: 1.0
+  image_edge_loss_weight: 0.2
+  image_edge_target:
+    method: standardized_center_to_four_neighbor_mean_l2
+    threshold_fit: train_10shot_centers_only
+    threshold_quantile: 0.5
+output:
+  root: outputs/supplement/boundary/honghu_family_formal

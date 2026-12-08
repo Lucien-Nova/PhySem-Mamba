@@ -1,0 +1,56 @@
+dataset_name: whu_hi_honghu
+role: boundary_auxiliary
+raw_root: data/raw/whu_hi/WHU-Hi-HongHu
+source:
+  official_page: https://rsidea.whu.edu.cn/resource_WHUHi_sharing.htm
+  official_envi_download: http://rsidea-whu-hi.mikecrm.com/dXFA4Pu
+  citation: 'Y. Zhong et al., WHU-Hi: UAV-borne hyperspectral with high spatial resolution
+    benchmark datasets, Remote Sensing of Environment 250 (2020).'
+license:
+  status: verified_from_official_page
+  terms: academic_use_only
+  commercial_use: prohibited
+metadata:
+  format: ENVI
+  cube_file: WHU-Hi-HongHu.bsq
+  cube_header: WHU-Hi-HongHu.hdr
+  label_file: WHU-Hi-HongHu_gt.bsq
+  label_header: WHU-Hi-HongHu_gt.hdr
+  expected_shape_hwb:
+  - 940
+  - 475
+  - 270
+  expected_num_classes: 22
+  wavelength_trust_level: A
+  wavelength_source: scene_original_envi_header
+  value_type: unverified
+protocol:
+  bundled_train_test_masks: reference_only
+  bundled_masks_reason: They violate the patch-footprint disjointness required by
+    this project.
+  required_split_strategy: five_frozen_region_level_splits_with_patch_buffer
+stage2:
+  patch_size: 15
+  block_size: 21
+  fractions:
+  - 0.5
+  - 0.2
+  - 0.3
+  split_seeds:
+  - 22001
+  - 22002
+  - 22003
+  - 22004
+  - 22005
+  shots_per_class:
+  - 10
+  - 20
+  - 50
+  expected_shots_per_class:
+  - 10
+  - 20
+  - 50
+  shot_seed_offset: 100000
+  min_train_per_class: 50
+  min_eval_per_class: 10
+  max_attempts: 2000

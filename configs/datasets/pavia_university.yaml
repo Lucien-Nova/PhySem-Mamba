@@ -1,0 +1,38 @@
+dataset_name: pavia_university
+role: urban_auxiliary
+raw_root: data/raw/pavia_university
+metadata:
+  expected_shape_hwb:
+  - 610
+  - 340
+  - 103
+  expected_num_classes: 9
+  wavelength_trust_level: unavailable
+  physical_experiments_enabled: false
+stage2:
+  p4_patch_selection_status: frozen
+  p4_selected_patch: 9
+  patch_size: 11
+  block_size: 21
+  fractions:
+  - 0.5
+  - 0.2
+  - 0.3
+  split_seeds:
+  - 23001
+  - 23002
+  - 23003
+  - 23004
+  - 23005
+  shots_per_class:
+  - 5
+  - 10
+  - 20
+  expected_shots_per_class:
+  - 5
+  - 10
+  - 20
+  shot_seed_offset: 100000
+  min_train_per_class: 20
+  min_eval_per_class: 10
+  max_attempts: 2000

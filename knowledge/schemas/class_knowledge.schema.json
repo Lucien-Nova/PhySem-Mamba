@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://physem.local/schemas/class_knowledge.schema.json",
+  "title": "PhySem-CenterMamba class knowledge",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "class_id",
+    "class_name",
+    "superclass",
+    "material_attributes",
+    "biophysical_attributes",
+    "spectral_attributes",
+    "spatial_attributes",
+    "confusable_classes",
+    "review_status"
+  ],
+  "properties": {
+    "class_id": {"type": "integer", "minimum": 0},
+    "class_name": {"type": "string", "minLength": 1},
+    "superclass": {"type": "string", "minLength": 1},
+    "material_attributes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "biophysical_attributes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "spectral_attributes": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/spectralAttribute"}
+    },
+    "spatial_attributes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "confusable_classes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "integer", "minimum": 0}
+    },
+    "review_status": {
+      "enum": ["draft", "reviewed", "rejected"]
+    }
+  },
+  "$defs": {
+    "spectralAttribute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "range_nm", "response_type", "confidence", "source_id"],
+      "properties": {
+        "text": {"type": "string", "minLength": 1},
+        "range_nm": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "prefixItems": [
+            {"type": "number", "exclusiveMinimum": 0},
+            {"type": "number", "exclusiveMinimum": 0}
+          ]
+        },
+        "response_type": {
+          "enum": [
+            "absorption",
+            "high_reflectance",
+            "low_reflectance",
+            "positive_slope",
+            "negative_slope"
+          ]
+        },
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "source_id": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}
